@@ -189,7 +189,9 @@ Fortfahren? "</string>
     <string name="pref_push_app_allow_register_summary">Erlauben Sie der App, sich für Push-Benachrichtigungen zu registrieren</string>
     <string name="pref_push_app_wake_for_delivery_title">Starte App bei Push-Nachricht</string>
     <string name="pref_push_app_wake_for_delivery_summary">Starten Sie die App im Hintergrund, um eingehende Push-Nachrichten zu empfangen</string>
-    <string name="pref_gcm_enable_mcs_summary">Cloud-Messaging ist ein Dienst für Push-Benachrichtigungen, der für modifizierte Apps verwendet wird. Um diesen zu nutzen, muss die Geräteregistrierung aktiviert sein</string>
+    <string name="pref_gcm_enable_mcs_summary">Cloud-Messaging ist ein Dienst für Push-Benachrichtigungen, der für modifizierte Apps verwendet wird. Um diesen zu nutzen, muss die Geräteregistrierung aktiviert sein
+
+</string>
     <string name="pref_gcm_confirm_new_apps_title">Bestätige neue Apps</string>
     <string name="pref_gcm_confirm_new_apps_summary">Neue Apps müssen vor der Registrierung für Push-Benachrichtigungen bestätigt werden</string>
     <string name="pref_gcm_remove_registers">Entferne alle registrierten Apps</string>
